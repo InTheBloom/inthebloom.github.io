@@ -6,8 +6,22 @@
     <description>Recent content in Tags on InTheDayDream</description>
     <generator>Hugo</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://inthebloom.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>JavaScript</title>
+      <link>https://inthebloom.github.io/tags/javascript/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://inthebloom.github.io/tags/javascript/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>UECPG Advent Calendar</title>
+      <link>https://inthebloom.github.io/tags/uecpg-advent-calendar/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://inthebloom.github.io/tags/uecpg-advent-calendar/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Announcement</title>
       <link>https://inthebloom.github.io/tags/announcement/</link>
@@ -86,13 +100,6 @@
       <description></description>
     </item>
     <item>
-      <title>UECPG Advent Calendar</title>
-      <link>https://inthebloom.github.io/tags/uecpg-advent-calendar/</link>
-      <pubDate>Sat, 13 Dec 2025 00:00:00 +0900</pubDate>
-      <guid>https://inthebloom.github.io/tags/uecpg-advent-calendar/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Vim</title>
       <link>https://inthebloom.github.io/tags/vim/</link>
       <pubDate>Mon, 08 Dec 2025 00:00:00 +0900</pubDate>
@@ -111,13 +118,6 @@
       <link>https://inthebloom.github.io/tags/icpc/</link>
       <pubDate>Sat, 05 Jul 2025 00:00:00 +0900</pubDate>
       <guid>https://inthebloom.github.io/tags/icpc/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Javascript</title>
-      <link>https://inthebloom.github.io/tags/javascript/</link>
-      <pubDate>Fri, 21 Mar 2025 00:00:00 +0900</pubDate>
-      <guid>https://inthebloom.github.io/tags/javascript/</guid>
       <description></description>
     </item>
     <item>
