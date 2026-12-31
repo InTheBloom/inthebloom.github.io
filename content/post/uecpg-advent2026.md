@@ -3,7 +3,7 @@ title: コッホ雪片 in JavaScript
 # description: 
 
 date: 2026-12-06
-# lastmod: yyyy-mm-dd
+lastmod: 2026-12-31
 # hidedate: true
 
 # ogimage: https://hoge/fuga/piyo.img
@@ -24,7 +24,7 @@ archives:
 ---
 
 ## はじめに
-[電通大プログラミング教室 Advent Calendar 2026](https://adventar.org/calendars/13060)の8日目です。
+[電通大プログラミング教室 Advent Calendar 2026](https://adventar.org/calendars/13060)の5日目です。
 昨日作ろうと思っていたんだけど、あまりの疲れに気絶していました。
 今日は5時50分に起きたので間に合うやろの精神で作りました。
 <div style="overflow: scroll;">
